@@ -1,0 +1,27 @@
+# Virtual environments
+.venv/
+labelstudio-venv/
+
+# Data & output directories
+data/
+lidar_output/
+orchard_health/
+Almond Project/
+
+# Videos & model weights
+*.mp4
+*.pt
+
+# macOS
+.DS_Store
+.VolumeIcon.*
+._*
+
+# Python
+__pycache__/
+*.pyc
+
+# Large/binary files
+*.docx
+*.csv
+*.bag
